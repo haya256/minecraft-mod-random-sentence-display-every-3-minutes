@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "randomsentence",
+  "version": "${version}",
+
+  "name": "Random Sentence Display",
+  "description": "3分ごとにランダムな文章をチャットに表示するMOD",
+  "authors": [
+    "haya2"
+  ],
+  "contact": {},
+
+  "license": "MIT",
+
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.randomsentence.RandomSentenceMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}

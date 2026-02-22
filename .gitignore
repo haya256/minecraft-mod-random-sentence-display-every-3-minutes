@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# 一時ファイル
+.tmp/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# macOS
+.DS_Store
+
+# Fabric Loom
+run/
